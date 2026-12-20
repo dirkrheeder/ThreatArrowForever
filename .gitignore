@@ -1,0 +1,12 @@
+# Release artifacts
+*.zip
+
+# Editor / OS files
+*~
+.DS_Store
+.vscode/
+.idea/
+
+# WoW saved variables and local logs
+WTF/
+Logs/
