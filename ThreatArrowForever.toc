@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Threat Arrow Forever
+## Notes: For assigned tanks: marks the visible enemy with the highest readable threat warning.
+## Version: 0.2.0
+## SavedVariables: ThreatArrowForeverDB
+## OptionalDeps: BlizzThreatPlates-Forever
+
+ThreatArrowForever.lua
